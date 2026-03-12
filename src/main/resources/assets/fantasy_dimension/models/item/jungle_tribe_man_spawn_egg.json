@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fantasy_dimension:item/jungle_tribe_man_spawn_egg"
+  }
+}
